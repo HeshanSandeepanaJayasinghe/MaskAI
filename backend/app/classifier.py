@@ -47,7 +47,7 @@ class MaskClassifier:
         rgb_face = cv2.cvtColor(bgr_face, cv2.COLOR_BGR2RGB)
         resized = cv2.resize(rgb_face, self.INPUT_SIZE, interpolation=cv2.INTER_AREA)
         face_array = np.asarray(resized, dtype=np.float32)
-        return preprocess_input(face_array)
+        return face_array
 
     @staticmethod
     def _is_with_mask_label(label: str) -> bool:
